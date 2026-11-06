@@ -25,6 +25,10 @@ pnpm-debug.log*
 # Vercel
 .vercel
 
+# Typescript
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
 # OS metadata
 .DS_Store
 Thumbs.db
